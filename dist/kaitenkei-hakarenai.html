@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>回転計で回転数が測れない原因｜下限と検出距離の差 | 工具えらび堂</title>
+<meta name="description" content="ハンディ回転計(タコメーター)で低速が測れない・離れると反応しない・値がばらつくのはなぜ?小野測器・カスタム・マザーツール公式の6機種の測定範囲の下限、検出距離、表示更新時間、精度の書き方を並べ、型番を絞る順番を整理します。">
+<meta name="google-site-verification" content="fPGxypaCp2QvXPFkW9chnTXoec4QW44WGpv4LwKJw0M">
+<link rel="canonical" href="https://kougu-erabido.vercel.app/kaitenkei-hakarenai">
+<meta property="og:title" content="回転計で回転数が測れない原因｜下限と検出距離の差 | 工具えらび堂">
+<meta property="og:description" content="ハンディ回転計(タコメーター)で低速が測れない・離れると反応しない・値がばらつくのはなぜ?小野測器・カスタム・マザーツール公式の6機種の測定範囲の下限、検出距離、表示更新時間、精度の書き方を並べ、型番を絞る順番を整理します。">
+<meta property="og:url" content="https://kougu-erabido.vercel.app/kaitenkei-hakarenai">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "回転計で回転数が測れない原因｜下限と検出距離の差",
+      "description": "ハンディ回転計(タコメーター)で低速が測れない・離れると反応しない・値がばらつくのはなぜ?小野測器・カスタム・マザーツール公式の6機種の測定範囲の下限、検出距離、表示更新時間、精度の書き方を並べ、型番を絞る順番を整理します。",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "inLanguage": "ja",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://kougu-erabido.vercel.app/kaitenkei-hakarenai"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "中村太一"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "工具えらび堂",
+        "url": "https://kougu-erabido.vercel.app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://kougu-erabido.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "回転計で回転数が測れない原因｜下限と検出距離の差",
+          "item": "https://kougu-erabido.vercel.app/kaitenkei-hakarenai"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">工具えらび堂</a>
+    <p class="site-desc">規格と公式スペックで選ぶ、誠実な工具選定ガイド</p>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/">ホーム</a> &rsaquo; <span>回転計で回転数が測れない原因｜下限と検出距離の差</span></nav>
+<p class="article-meta">更新日: 2026-11-30 ／ カテゴリ: 比較・選定</p>
+<article><h1>回転計で回転数が測れない原因｜下限と検出距離の差</h1><p>ハンディ回転計(タコメーター)で、<strong>ゆっくり回る軸だと数字が出ない、少し離れると反応しない、同じ軸を測っているのに表示が毎回少しずつ違う</strong>という場面は、<strong>「測定範囲の下限」「検出距離」「表示更新時間(サンプリング)」「精度の書き方」</strong>の4つの欄で、メーカーの仕様表からそれぞれ確かめられます。この記事では小野測器・カスタム・マザーツールのハンディ回転計6機種を扱います。</p>
+<p>この記事は、<strong>各メーカー公式サイトの製品ページに載っている内容を、そのまま並べて整理する記事</strong>です。<strong>実際に測って確かめた記事ではありません。</strong>測れない・ばらつく理由は<strong>製品ページの欄で説明できる範囲だけ</strong>を扱い、それ以外の原因は推測で挙げません。各社で単位の書き方が「r/min」「rpm」「RPM」と違いますが、この記事では製品ページの表記のまま載せます。</p>
+
+<div class="point-box"><span class="pb-title">先に結論</span>
+<ul>
+<li><strong>低速が測れないのは、まず測定範囲の下限を見ます。</strong>カスタム RM-01U は100.0 rpmから、小野測器 HT-4200 は反射マーク1枚で30 r/minからです。接触式の HT-3200 とマザーツール DT-2230(接触式)は0.5からです</li>
+<li><strong>HT-4200 は反射マークを増やすと下限が下がります。</strong>8枚で4 r/minから測れる代わりに、上限は6,250 r/minになります。何枚貼ったかは切替スイッチで設定する仕組みです</li>
+<li><strong>離れると反応しないのは、検出距離の欄です。</strong>HT-4200・HT-5500 は20～300mm、RM-2000 は50～300mm、DT-2230 は50～1200mm(反射テープ10mm四方・1,800RPMの条件付き)。RM-01U は製品ページに距離の欄がありません</li>
+<li><strong>表示が変わる間隔は機種で違います。</strong>RM-01U は約2回/秒、DT-2230 は約1回/秒、RM-2000 は約1.0～10.0秒/回。小野測器 HT-4200・HT-3200 は1秒で、低速域では2秒。HT-5500 は約1秒で、60 r/min 以下では測定時間が周期時間の約2倍(Max)かかります</li>
+<li><strong>精度は「±1 r/min」のような幅で書く機種と、「±(0.1%rdg+1dgt)」のように読み値の割合で書く機種があります。</strong>同じ1,800 r/minでも、公表値から読める幅は機種とレンジで±0.2〜約±2.8まで違います</li>
+<li><strong>HT-5500 の精度には手ぶれの誤差が含まれず、接触測定では接触子の滑りが加わる、と製品ページに注記があります。</strong></li>
+</ul></div>
+
+<h2>理由1: 測定範囲の下限より遅い</h2>
+<p><strong>「ゆっくり回る軸だと数字が出ない」は、測定範囲の下限の欄で説明できます。</strong>6機種の測定範囲は次のとおりです。</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>機種</th><th>方式</th><th>回転速度の測定範囲</th></tr></thead>
+<tbody>
+<tr><td>小野測器 HT-3200</td><td>接触式</td><td>Lo 0.5～2,000.0 r/min/Hi 5～10,000 r/min</td></tr>
+<tr><td>マザーツール DT-2230</td><td>非接触・接触</td><td>非接触 5.0～99,999RPM/接触 0.5～19,999RPM</td></tr>
+<tr><td>カスタム RM-2000</td><td>非接触(RM-10で接触も)</td><td>6.0～99999.9 rpm</td></tr>
+<tr><td>小野測器 HT-5500</td><td>非接触・接触</td><td>非接触 Lo 6.0～600.0/Hi 6～99999 r/min、接触 Hi は6～20000 r/min</td></tr>
+<tr><td>小野測器 HT-4200</td><td>非接触</td><td>30～50,000 r/min(反射マーク1枚)</td></tr>
+<tr><td>カスタム RM-01U</td><td>非接触</td><td>100.0～99,999 rpm</td></tr>
+</tbody>
+</table>
+</div>
+<p>出典は各メーカー公式の製品ページの仕様欄です(2026-11-30 確認)。下限の低い順に並べました。</p>
+<ul>
+<li><strong>RM-01U の下限は100.0 rpmです。</strong>1分間に100回転より遅い軸は、仕様上の測定範囲の外です</li>
+<li><strong>HT-4200 は、反射マーク1枚なら30 r/minからです。</strong>製品ページには、軸に8枚の反射マークを貼ることで「4 r/min の極低速からの測定が可能」とあります</li>
+<li><strong>接触式で0.5から測れるのは HT-3200 と DT-2230 です。</strong>HT-3200 の Lo レンジは0.1 r/min単位で表示します</li>
+<li><strong>HT-4200・HT-3200・HT-5500 は、測定範囲を超えると ERROR マークを表示する、と製品ページに書かれています。</strong>カスタム・マザーツールの製品ページには、範囲外のときの表示の欄がありません</li>
+</ul>
+<p>HT-4200 の反射マークの枚数と測定範囲の対応は、製品ページに次のように公表されています。</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>反射マークの枚数</th><th>1枚</th><th>2枚</th><th>3枚</th><th>4枚</th><th>6枚</th><th>8枚</th></tr></thead>
+<tbody>
+<tr><td>測定範囲(r/min)</td><td>30～50,000</td><td>15～25,000</td><td>10～16,667</td><td>8～12,500</td><td>5～8,333</td><td>4～6,250</td></tr>
+</tbody>
+</table>
+</div>
+<p>出典は小野測器公式の HT-4200 製品ページの仕様欄です(2026-11-30 確認)。<strong>マークを増やすと、下限も上限もおおよそ枚数分の1になります。</strong>1回転あたりの反射マーク数は「1, 2, 3, 4, 6, 8枚に切替スイッチで対応」と書かれていて、貼った枚数をスイッチで設定する仕組みです。設定と貼った枚数が違うときにどう表示されるかは、製品ページに書かれていないため記載しません。</p>
+
+<h2>理由2: 検出距離の外から当てている</h2>
+<p><strong>「少し離れると反応しない」「近づけすぎると測れない」は、検出距離の欄です。</strong>非接触式は、軸に貼った反射マーク(反射テープ・反射シール)に光を当てて回転を数えます。</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>機種</th><th>検出距離(製品ページの表記)</th><th>付属の反射マーク</th></tr></thead>
+<tbody>
+<tr><td>小野測器 HT-4200</td><td>20～300mm</td><td>1シート(12mm角25枚)</td></tr>
+<tr><td>小野測器 HT-5500</td><td>反射検出距離 20～300mm</td><td>1シート(12mm角25枚)</td></tr>
+<tr><td>カスタム RM-2000</td><td>50～300mm(反射テープ)</td><td>反射テープ×10</td></tr>
+<tr><td>マザーツール DT-2230</td><td>50～1200mm(反射テープ10mm四方・1,800RPMに於いて)</td><td>反射テープ</td></tr>
+<tr><td>カスタム RM-01U</td><td>欄なし</td><td>反射テープ(20×150mm、5枚入り)</td></tr>
+</tbody>
+</table>
+</div>
+<p>出典は各メーカー公式の製品ページの仕様欄・付属品欄です(2026-11-30 確認)。HT-3200 は接触式のため、この表に入れていません。</p>
+<ul>
+<li><strong>RM-2000 と DT-2230 は、50mmより近いと検出距離の外です。</strong>HT-4200・HT-5500 の下限は20mmです</li>
+<li><strong>DT-2230 の1200mmは、「反射テープ10mm四方・1,800RPM」という条件付きの値です。</strong>テープの大きさや回転数が違うときにどこまで届くかは、製品ページに書かれていないため記載しません</li>
+<li><strong>RM-01U は、測定距離の欄が製品ページにありません。</strong>公式表記を確認できていないため記載しません</li>
+<li><strong>反射マークを貼らずに測る使い方は、どの製品ページにも書かれていません。</strong>RM-01U・RM-2000 は、付属の反射シールを測定対象物に貼り付けて測ると書かれています</li>
+<li><strong>小野測器のハンディタコメーター概要のページには、反射マークは回転軸が停止したことを確認してから貼るように、という注意書きがあります。</strong></li>
+</ul>
+<p>「離れると測れない」は、光や赤外線で測る道具に共通の見る所です。レーザー距離計は<a href="/laser-kyorikei-hakarenai">レーザー距離計で測れない原因</a>、放射温度計は距離係数として<a href="/housha-ondokei-hakarenai">放射温度計で正しく測れない原因</a>で整理しています。</p>
+
+<h2>理由3: 表示の更新間隔と精度の幅で、値が動いて見える</h2>
+<p><strong>「同じ軸なのに表示が毎回違う」は、表示が切り替わる間隔と、精度の欄に書かれた幅の両方で見ます。</strong></p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>機種</th><th>表示の更新(製品ページの欄名と値)</th><th>精度(製品ページの表記)</th></tr></thead>
+<tbody>
+<tr><td>カスタム RM-01U</td><td>サンプリング 約2回/秒</td><td>±(0.02%rdg+1dgt)(23±5℃のとき)</td></tr>
+<tr><td>マザーツール DT-2230</td><td>サンプリング 約1回/秒</td><td>±(0.1%rdg＋1dgt)</td></tr>
+<tr><td>小野測器 HT-4200</td><td>表示更新時間 1秒(60/反射マーク数 r/min以下では2秒)</td><td>30～12,499 r/min: ±1 r/min以内(反射マーク1枚の時)</td></tr>
+<tr><td>小野測器 HT-3200</td><td>表示更新時間 1秒(Lo 0.5～1.0、Hi 5～10 r/minでは2秒)</td><td>Lo 1250.0～2000.0 r/min: ±0.2 r/min以内/Hi 5～10000 r/min: ±1 r/min以内</td></tr>
+<tr><td>小野測器 HT-5500</td><td>表示更新時間 約1秒/測定時間 1秒＋1周期時間以内</td><td>表示値(小数点を除いたカウント値)×(±0.02%)±1カウント</td></tr>
+<tr><td>カスタム RM-2000</td><td>サンプリング 約1.0～10.0秒/回</td><td>±(0.01%rdg+1dgt)</td></tr>
+</tbody>
+</table>
+</div>
+<p>出典は各メーカー公式の製品ページの仕様欄です(2026-11-30 確認)。</p>
+<ul>
+<li><strong>RM-2000 のサンプリングは「約1.0～10.0秒/回」で、表示が切り替わるまで最大10秒ほどかかる書き方です。</strong>何によって1秒と10秒が分かれるかは、製品ページに書かれていないため記載しません</li>
+<li><strong>小野測器 HT-4200・HT-3200 は、ゆっくり回る軸では表示更新時間が2秒になります。</strong>HT-5500 は表示更新時間が約1秒で、測定時間が「1秒＋1周期時間以内」「60 r/min 以下の場合周期時間の約2倍(Max)」と書かれています。たとえば 6 r/min なら1回転が10秒なので、当サイトの計算では最大20秒ほどかかる書き方です</li>
+<li><strong>「rdg」は読み値(表示値)、「dgt」は表示の最小桁を指す書き方として使われています。</strong>読み値に比例する部分と、最後の桁のぶれが足し合わされます</li>
+</ul>
+<p>同じ<strong>1,800 r/min</strong>の軸を測ったとき、精度の欄が許す幅を公表値から換算すると次のようになります。</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>機種</th><th>計算</th><th>許される幅(当サイトの換算)</th></tr></thead>
+<tbody>
+<tr><td>カスタム RM-2000</td><td>1,800×0.01%=0.18、1dgt=0.1 rpm</td><td>約±0.28 rpm</td></tr>
+<tr><td>カスタム RM-01U</td><td>1,800×0.02%=0.36、1dgt=0.1 rpm</td><td>約±0.46 rpm</td></tr>
+<tr><td>小野測器 HT-4200</td><td>30～12,499 r/minの欄</td><td>±1 r/min以内(公表値そのまま)</td></tr>
+<tr><td>小野測器 HT-3200</td><td>Loレンジ(0.5～2,000.0 r/min)の1250.0～2000.0 r/minの欄/Hiレンジ5～10000 r/minの欄</td><td>Lo: ±0.2 r/min以内、Hi: ±1 r/min以内(公表値そのまま)</td></tr>
+<tr><td>小野測器 HT-5500</td><td>1800カウント×0.02%=0.36カウント＋1カウント(Hiレンジは1 r/min単位)</td><td>約±1.36 r/min</td></tr>
+<tr><td>マザーツール DT-2230</td><td>1,800×0.1%=1.8、1dgt=1RPM(1,000RPM以上)</td><td>約±2.8RPM</td></tr>
+</tbody>
+</table>
+</div>
+<p>この表の「約」の値は、当サイトが製品ページの精度と分解能から計算したもので、メーカーの表記ではありません。1dgt は、その回転数での分解能(RM-01U・RM-2000 は0.1 rpm、DT-2230 は1RPM)として計算しました。HT-5500 は1,800 r/minが Lo レンジ(上限600.0)を超えるため Hi レンジ(1 r/min単位)で計算しました。HT-3200 は1,800 r/minが Lo レンジ(上限2,000.0)にも入るため、両方のレンジの公表値を載せています。</p>
+<ul>
+<li><strong>2台の回転計で同じ軸の値が食い違うときは、まず両方の幅を足した範囲に収まっているかを見ます。</strong>たとえば RM-01U と DT-2230 なら、1,800 r/min付近で約±0.46と約±2.8です</li>
+<li><strong>RM-01U の確度には「23±5 ℃のとき」という条件が付いています。</strong>ほかの温度でどれだけ変わるかは、製品ページに書かれていないため記載しません</li>
+<li><strong>表示の細かさ(分解能)と精度は別の欄です。</strong>DT-2230 は1,000RPM未満で0.1RPM単位で表示しますが、精度は±(0.1%rdg＋1dgt)です</li>
+</ul>
+<p>「表示の細かさと許される誤差は別」という構造は、<a href="/digital-kakudokei-awanai">デジタル角度計が合わない原因</a>でも最小表示と精度の欄で、<a href="/digital-nogisu-hyouji-okashii">デジタルノギスの表示がおかしい原因</a>でも最小読取値と最大許容誤差の欄で整理しています。</p>
+
+<h2>理由4: 手ぶれと、接触子の滑り</h2>
+<p><strong>製品ページに、精度に含まれない誤差を書いているのは小野測器の HT-5500 です。</strong>測定精度の注記に、手ぶれによる誤差は含まれていないこと、接触測定の時は接触子の滑り・精度が加わることが書かれています。</p>
+<ul>
+<li><strong>手で持って測る場合、表に書いた精度の幅の外のずれが出ることがある、と読める注記です。</strong>どれくらいずれるかの数値は製品ページに無いため記載しません</li>
+<li><strong>HT-5500 には、別売の HT-0521B スタンド冶具と HT-0522 マグネットスタンドがオプションとして載っています。</strong>本体を固定して測るための品です</li>
+<li><strong>接触式は、接触子を軸に押し当てて回します。</strong>HT-3200・HT-5500 の回転接触子は KS-300(回転測定用円錐形ゴム先)、DT-2230 はポジタイプ・ネガタイプの RPM 接触子が付属します。カスタムは RM-10 にゴム接触子×3が入っています</li>
+<li><strong>小野測器の概要ページには、接触式で高速に回転する機器を測るのは大変危険で、巻き込まれや接触子のはずれに注意し、ゴーグル等を使うように、という注意書きがあります。</strong></li>
+</ul>
+<p>回転数そのものが落ちている(工具や機械の側の問題)かどうかを見る記事もあります。かくはん機で回転が落ちる場面は<a href="/kakuhanki-mazaranai">かくはん機で混ざらない原因</a>、砥石の許容回転数は<a href="/grinder-toishi-size">ディスクグラインダーの砥石の選び方</a>で整理しています。</p>
+
+<h2>測っている途中で表示が消えるとき: オートパワーオフ</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>機種</th><th>製品ページの記載</th></tr></thead>
+<tbody>
+<tr><td>小野測器 HT-4200・HT-3200</td><td>測定終了後、最終測定値を約30秒間表示し、30秒後に自動消灯</td></tr>
+<tr><td>カスタム RM-01U</td><td>オートパワーオフ 約10分(解除可能)</td></tr>
+<tr><td>カスタム RM-2000</td><td>オートパワーオフ 3分(解除不可)</td></tr>
+<tr><td>小野測器 HT-5500・マザーツール DT-2230</td><td>オートパワーオフの欄なし</td></tr>
+</tbody>
+</table>
+</div>
+<p>出典は各メーカー公式の製品ページの仕様欄・製品概要です(2026-11-30 確認)。</p>
+<ul>
+<li><strong>RM-2000 のオートパワーオフは3分で、解除できないと書かれています。</strong>長く連続で見たいときは、この欄を先に確かめます</li>
+<li><strong>小野測器 HT-4200・HT-3200 の製品ページには「乾電池はお客様にてご用意ください」とあります。</strong>一方、小野測器のハンディタコメーター概要ページの付属品欄には単4型乾電池×3が載っていて、2つのページで表記が違います。購入時に販売店かメーカーで確かめてください</li>
+<li><strong>電池の持ちは、HT-5500 がバックライト OFF で32時間以上・ON で8時間以上、DT-2230 が非接触式で約30時間・接触式で約70時間と、使い方で分けて書かれています。</strong></li>
+</ul>
+
+<p>回転計は、工場の設備点検や保全で、同じ機種を複数台そろえて使うことがあります。この記事の下の見積依頼から、<strong>測る回転数のおおよその範囲(特に一番遅い回転)、接触式・非接触式のどちらで測りたいか、測る位置までの距離、周速度も測るか、必要な台数</strong>を書いて送れば、見積を取れます。<strong>放射温度計やテスターなど他の測定器をあわせて手配する場合は、その型番と台数も書いてもらえると見積が1回で済みます。</strong></p>
+
+<h2>公式の仕様の一覧</h2>
+<p>接触式・非接触式・両用の3タイプ、下限0.5から100.0までの違い、検出距離と表示更新の違いがわかる6機種の一覧です。<strong>小野測器・カスタム・マザーツールの3社の公表値を並べました。</strong>HIOKI・ライン精機・シンワ測定のハンディ回転計は、今回の調査では公式の製品ページを確認できていないため入っていません。</p>
+
+<div class="sort-bar" role="group" aria-label="並び替え">
+  <span class="sort-label">並び替え:</span>
+  <button class="sort-btn" data-key="price">価格</button>
+  <button class="sort-btn" data-key="feature">スペック</button>
+  <button class="sort-btn" data-key="maker">メーカー</button>
+</div>
+<div class="table-wrap">
+  <table class="product-table" id="product-table">
+    <thead><tr><th>メーカー</th><th>型番</th><th>スペック分類</th><th>詳細スペック</th><th>実勢価格目安</th><th>販売店</th></tr></thead>
+    <tbody>
+      <tr data-price="0" data-maker="小野測器" data-feature="非接触式。反射マーク1枚で30～50,000 r/min。マークを増やすと下限が下がり、8枚で4 r/minから(上限は6,250 r/min)。検出距離20～300mm。90g(電池含まず)">
+        <td class="td-maker">小野測器</td>
+        <td class="td-model">非接触式 デジタルハンディタコメーター HT-4200</td>
+        <td><span class="feature-tag">非接触式。反射マーク1枚で30～50,000 r/min。マークを増やすと下限が下がり、8枚で4 r/minから(上限は6,250 r/min)。検出距離20～300mm。90g(電池含まず)</span></td>
+        <td class="td-spec">検出方式 可視光光電反射式/回転速度測定範囲 反射マーク1枚:30～50,000 r/min、2枚:15～25,000、3枚:10～16,667、4枚:8～12,500、6枚:5～8,333、8枚:4～6,250 r/min/1回転あたりの反射マーク数 1・2・3・4・6・8枚に切替スイッチで対応/測定単位 1 r/min/測定精度(反射マーク1枚の時) 30～12,499 r/min:±1 r/min以内、12,500～24,999 r/min:±2 r/min以内、25,000～50,000 r/min:±4 r/min以内/検出距離 20～300mm/表示更新時間 1秒(60/反射マーク数 r/min以下の回転速度では2秒)/データホールド 測定終了後、最終測定値を約30秒間表示し自動消灯/メモリー 最大10個/電源 単4型乾電池(1.5V)×3本/連続使用時間 約20時間(アルカリ乾電池使用、20℃にて)/使用温度範囲 0～+40℃/使用湿度範囲 35～85%RH/質量 約90g(電池含まず)/外形寸法 62×129×26.4mm/付属品 反射マーク1シート(12mm角25枚)、取扱説明書(和英)/価格 製品ページの価格欄が空欄のため記載しない</td>
+        <td class="td-price">実売価格は未調査<span class="price-note">小野測器公式の製品ページの「価格」欄が空欄で、標準価格を確認できていないため価格は載せていない(調査日2026-11-30)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B0%8F%E9%87%8E%E6%B8%AC%E5%99%A8%20%E9%9D%9E%E6%8E%A5%E8%A7%A6%E5%BC%8F%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%BF%E3%82%B3%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%20HT-4200%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E5%B0%8F%E9%87%8E%E6%B8%AC%E5%99%A8%20%E9%9D%9E%E6%8E%A5%E8%A7%A6%E5%BC%8F%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%BF%E3%82%B3%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%20HT-4200&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="0" data-maker="小野測器" data-feature="接触式。Loレンジ0.5～2,000.0 r/min(0.1 r/min単位)、Hiレンジ5～10,000 r/min。下限0.5 r/minは DT-2230(接触式)と並んで6機種で最も低い。付属の周速リングで周速度も測れる">
+        <td class="td-maker">小野測器</td>
+        <td class="td-model">接触式 デジタルハンディタコメーター HT-3200</td>
+        <td><span class="feature-tag">接触式。Loレンジ0.5～2,000.0 r/min(0.1 r/min単位)、Hiレンジ5～10,000 r/min。下限0.5 r/minは DT-2230(接触式)と並んで6機種で最も低い。付属の周速リングで周速度も測れる</span></td>
+        <td class="td-spec">検出方式 接触式(検出素子 透過型フォトセンサー、パルス数60 P/R)/回転速度測定範囲(KS-300使用) Loレンジ:0.5～2,000.0 r/min、Hiレンジ:5～10,000 r/min/測定単位 Lo:0.1 r/min、Hi:1 r/min/測定精度 Lo 0.5～1249.9 r/min:±0.1 r/min以内、1250.0～2000.0 r/min:±0.2 r/min以内、Hi 5～10000 r/min:±1 r/min以内/周速度測定範囲 KS-200使用(付属) Lo:0.05～200.00 m/min、Hi:0.5～1000.0 m/min、KS-100使用(オプション) Lo:0.5～2000.0 mm/s、Hi:5～10000 mm/s/表示更新時間 1秒(Lo 0.5～1.0 r/min、Hi 5～10 r/minでは2秒)/データホールド 最終測定値を約30秒間表示し自動消灯/メモリー 最大10個/電源 単4型乾電池(1.5V)×3本/連続使用時間 約20時間(アルカリ乾電池使用、20℃にて)/使用温度範囲 0～+40℃/質量 約160g(電池含まず)/外形寸法 63×172×38.5mm/付属品 KS-300回転接触子×2、KS-200周速リング×1、取扱説明書(和英)/価格 製品ページの価格欄が空欄のため記載しない</td>
+        <td class="td-price">実売価格は未調査<span class="price-note">小野測器公式の製品ページの「価格」欄が空欄で、標準価格を確認できていないため価格は載せていない(調査日2026-11-30)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B0%8F%E9%87%8E%E6%B8%AC%E5%99%A8%20%E6%8E%A5%E8%A7%A6%E5%BC%8F%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%BF%E3%82%B3%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%20HT-3200%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E5%B0%8F%E9%87%8E%E6%B8%AC%E5%99%A8%20%E6%8E%A5%E8%A7%A6%E5%BC%8F%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%BF%E3%82%B3%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%20HT-3200&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="0" data-maker="小野測器" data-feature="接触・非接触の両用。非接触はLoレンジ6.0～600.0 r/min、Hiレンジ6～99999 r/min。反射検出距離20～300mm。製品ページに「手ぶれによる誤差は含まれておりません」の注記">
+        <td class="td-maker">小野測器</td>
+        <td class="td-model">接触・非接触両用 デジタルハンディタコメーター HT-5500</td>
+        <td><span class="feature-tag">接触・非接触の両用。非接触はLoレンジ6.0～600.0 r/min、Hiレンジ6～99999 r/min。反射検出距離20～300mm。製品ページに「手ぶれによる誤差は含まれておりません」の注記</span></td>
+        <td class="td-spec">検出方式 可視光光電反射方式、接触方式(接触アダプターHT-0502装着時)/測定範囲 非接触 Lo:6.0～600.0 r/min、Hi:6～99999 r/min、接触 Lo:6.0～600.0 r/min、Hi:6～20000 r/min/反射検出距離 20～300mm/測定時間 1秒＋1周期時間以内(60 r/min以下の場合は周期時間の約2倍(Max))/表示更新時間 約1秒/測定精度 表示値(小数点を除いたカウント値)×(±0.02%)±1カウント(非接触測定のもの。手ぶれによる誤差は含まない。接触測定の時は接触子の滑り、精度が加わる)/メモリー 最大20データ/アナログ出力・パルス出力 標準装備/電源 単4形乾電池(1.5V)×4個、または専用ACアダプター(オプション PB-7090)/電池寿命 32時間以上(バックライトOFF時)、8時間以上(バックライトON時)/使用温度範囲 0～+40℃/質量(乾電池含む) 約220g(本体のみ)、約282g(接触アダプター＋回転接触子)/外形寸法 66×180.5×47.5mm(本体のみ)/付属品 HT-0502接触式アダプター、KS-300回転接触子、KS-200周速リング、反射マーク1シート(12mm角25枚)、キャリングケース、取扱説明書/価格 製品ページの価格欄が空欄のため記載しない</td>
+        <td class="td-price">実売価格は未調査<span class="price-note">小野測器公式の製品ページの「価格」欄が空欄で、標準価格を確認できていないため価格は載せていない(調査日2026-11-30)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%B0%8F%E9%87%8E%E6%B8%AC%E5%99%A8%20%E6%8E%A5%E8%A7%A6%E3%83%BB%E9%9D%9E%E6%8E%A5%E8%A7%A6%E4%B8%A1%E7%94%A8%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%BF%E3%82%B3%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%20HT-5500%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E5%B0%8F%E9%87%8E%E6%B8%AC%E5%99%A8%20%E6%8E%A5%E8%A7%A6%E3%83%BB%E9%9D%9E%E6%8E%A5%E8%A7%A6%E4%B8%A1%E7%94%A8%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%E3%82%BF%E3%82%B3%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%20HT-5500&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="17600" data-maker="カスタム" data-feature="非接触型の小型機。測定範囲は100.0～99,999 rpmで、6機種で下限が最も高い。サンプリング約2回/秒。測定距離の欄は製品ページに無い。115g(保護カバー装着時、電池含む)">
+        <td class="td-maker">カスタム</td>
+        <td class="td-model">デジタル回転計 RM-01U</td>
+        <td><span class="feature-tag">非接触型の小型機。測定範囲は100.0～99,999 rpmで、6機種で下限が最も高い。サンプリング約2回/秒。測定距離の欄は製品ページに無い。115g(保護カバー装着時、電池含む)</span></td>
+        <td class="td-spec">測定方式 非接触(測定対象物に反射シール(付属)を貼り付けて測定)/測定範囲 100.0～99,999 rpm/分解能 0.1rpm(100.0～19,999.9 rpm)、1rpm(それ以外)/確度 ±(0.02%rdg+1dgt)(23±5℃のとき)/サンプリング 約2回/秒/オートパワーオフ 約10分(解除可能)/使用温湿度 0～+50℃、70%RH以下(結露のないこと)/電源 単4形乾電池×2本/電池寿命 連続使用約30時間(アルカリ乾電池使用時)/寸法 本体 約W50×H104.6×D20.6mm/重量 約115g(保護カバー装着時、電池含む)/付属品 取扱説明書、ストラップ、保護カバー、反射テープ(20×150mm、5枚入り)/校正 可/測定距離 公式表記を確認できていないため記載しない/標準価格 17,600円(税別)</td>
+        <td class="td-price">17,600円<span class="price-note">価格の目安・調査日2026-11-30。カスタム公式の製品ページの標準価格(税別)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%BB%A2%E8%A8%88%20RM-01U%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%BB%A2%E8%A8%88%20RM-01U&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="31000" data-maker="カスタム" data-feature="非接触式で6.0～99999.9 rpm。測定距離50～300mm(反射テープ)。別売の接触式アダプタ RM-10(標準価格7,800円(税別))で接触式にも。オートパワーオフは3分で解除不可">
+        <td class="td-maker">カスタム</td>
+        <td class="td-model">デジタル回転計 RM-2000</td>
+        <td><span class="feature-tag">非接触式で6.0～99999.9 rpm。測定距離50～300mm(反射テープ)。別売の接触式アダプタ RM-10(標準価格7,800円(税別))で接触式にも。オートパワーオフは3分で解除不可</span></td>
+        <td class="td-spec">測定方式 非接触(測定対象物に付属の反射シールを貼り付けて測定)、別売の接触式アダプタRM-10装着で接触式にも対応/レンジ 6.0～99999.9 rpm/分解能 0.1 rpm/確度 ±(0.01%rdg+1dgt)/サンプリング 約1.0～10.0秒/回/測定距離 50～300mm(反射テープ)/レンジ切換 オートレンジ/オートパワーオフ 3分(解除不可)/使用温湿度 +5～+40℃、80%RH以下(結露のないこと)/電源 単4形乾電池×4本/電池寿命 約20時間(連続使用・アルカリ電池使用時)/寸法 約W58×H122×D28mm/重量 約140g(電池含む)/付属品 反射テープ×10、取扱説明書/標準価格 31,000円(税別)</td>
+        <td class="td-price">31,000円<span class="price-note">価格の目安・調査日2026-11-30。カスタム公式の製品ページの標準価格(税別)。接触式アダプタ RM-10(7,800円(税別))は別売。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%BB%A2%E8%A8%88%20RM-2000%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%BB%A2%E8%A8%88%20RM-2000&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="29000" data-maker="マザーツール" data-feature="非接触・接触・周速の3方式。非接触5.0～99,999RPM、接触0.5～19,999RPM。検出距離は50～1200mm(反射テープ10mm四方・1,800RPMに於いて)で、6機種で最も長い">
+        <td class="td-maker">マザーツール</td>
+        <td class="td-model">デジタル回転計 DT-2230</td>
+        <td><span class="feature-tag">非接触・接触・周速の3方式。非接触5.0～99,999RPM、接触0.5～19,999RPM。検出距離は50～1200mm(反射テープ10mm四方・1,800RPMに於いて)で、6機種で最も長い</span></td>
+        <td class="td-spec">測定範囲 非接触式:5.0～99,999RPM、接触式:0.5～19,999RPM、周速:0.05～1,999.9m/min/分解能 非接触式:0.1RPM(5.0～999.9RPM)、1RPM(1,000～99,999RPM)、接触式:0.1RPM(0.5～999.9RPM)、1RPM(1,000～19,999RPM)/精度 接触式・非接触式・周速:±(0.1%rdg＋1dgt)/検出距離(非接触式) 50～1200mm(反射テープ10mm四方・1,800RPMに於いて)/サンプリング 約1回/秒/機能 最終測定値・最大測定値・最小測定値表示、電池消耗表示/インターフェース データ出力端子(3.5mmジャック)/使用環境 温度0～50℃、湿度80%RH以下(結露無き事)/電源 単4形乾電池×4/電池寿命 約30時間(非接触式)、約70時間(接触式)(アルカリ電池使用)/サイズ 156(H)×53(W)×37(D)mm/付属品 ポジタイプRPM接触子×2、ネガタイプRPM接触子、反射テープ、取扱説明書、お試し電池/質量 公式表記を確認できていないため記載しない/希望小売価格 29,000円(税抜)</td>
+        <td class="td-price">29,000円<span class="price-note">価格の目安・調査日2026-11-30。マザーツール公式の製品ページの希望小売価格(税抜)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9E%E3%82%B6%E3%83%BC%E3%83%84%E3%83%BC%E3%83%AB%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%BB%A2%E8%A8%88%20DT-2230%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B6%E3%83%BC%E3%83%84%E3%83%BC%E3%83%AB%20%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%BB%A2%E8%A8%88%20DT-2230&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p class="price-disclaimer">※ 価格は編集部調査による目安(記事更新日時点)です。実際の販売価格は店舗・時期により変動します。スペックは各メーカー公式サイトの公表値に基づきます。</p>
+
+<p>型式と仕様は、各メーカー公式の製品ページの仕様欄・特長欄で確認できたものです。<strong>表の価格は、カスタムは製品ページの「標準価格(税別)」、マザーツールは「希望小売価格(税抜)」を価格の目安として載せたもの(2026-11-30 調査)です。</strong>小野測器の3機種は製品ページの価格欄が空欄だったため、価格を載せていません。実売価格は調べていません。</p>
+
+<h2>数字と表記を読むときの注意</h2>
+<ul>
+<li><strong>① 測れない・ばらつく理由として書いたのは、製品ページの欄(測定範囲・検出距離・表示更新時間・精度・注記)で説明できる範囲だけです。</strong>それ以外の原因は、公式表記を確認できていないため記載していません</li>
+<li><strong>② 1,800 r/minでの精度の幅は、当サイトの換算です。</strong>メーカーが公表した数字ではありません</li>
+<li><strong>③ RM-01U の測定距離、DT-2230 の質量、小野測器3機種の価格は、製品ページに値がありません</strong></li>
+<li><strong>④ 「rpm」「r/min」「RPM」は各社の表記のまま載せています。</strong></li>
+<li><strong>⑤ 価格はメーカーの標準価格・希望小売価格(税別)を目安として載せています。</strong>実際の販売価格は店舗・時期により違います</li>
+</ul>
+
+<h2>選ぶ前の確認手順</h2>
+<div class="point-box"><span class="pb-title">上から順に</span>
+<ol>
+<li><strong>測りたい一番遅い回転数を決める。</strong>100 r/minより遅いなら RM-01U は範囲外。30 r/minより遅いなら HT-4200 はマークを増やすか、接触式を考えます</li>
+<li><strong>軸に触れられるかを決める。</strong>触れられないなら非接触式(HT-4200・RM-01U・RM-2000)か両用(HT-5500・DT-2230)</li>
+<li><strong>測る位置までの距離を決める。</strong>20～50mmの近さなら HT-4200・HT-5500、300mmより遠いなら DT-2230(条件付き1200mm)</li>
+<li><strong>表示の更新を見る。</strong>RM-2000 は約1.0～10.0秒/回、RM-01U は約2回/秒</li>
+<li><strong>精度は、測る回転数で換算して比べる。</strong>割合(%rdg)で書かれた機種は、回転が速いほど幅が広がります</li>
+<li><strong>周速度(m/min)も測るなら、周速リングや周速用の機能の有無を見る。</strong>HT-3200・HT-5500・DT-2230 は製品ページに周速度の測定範囲があり、カスタムは RM-10 に周速リングが入っています</li>
+<li><strong>長く連続で見るなら、オートパワーオフの欄を見る。</strong>RM-2000 は3分で解除不可です</li>
+</ol></div>
+<p>電気設備の点検で回転計とあわせて使う測定器は、<a href="/tester-denryu-hakarenai">テスターで電流が測れない原因</a>でも、レンジの選び方を整理しています。</p>
+
+<h2>まとめ</h2>
+<ul>
+<li><strong>低速が測れないなら、測定範囲の下限。</strong>RM-01U は100.0 rpm、HT-4200 は30 r/min(マーク8枚で4 r/min)、接触式の HT-3200・DT-2230 は0.5から</li>
+<li><strong>離れると測れないなら、検出距離。</strong>20～300mm、50～300mm、50～1200mm(条件付き)と機種で違う</li>
+<li><strong>表示が動くなら、更新間隔と精度の幅。</strong>1,800 r/minで±0.2〜約±2.8(HT-3200 Lo レンジの公表値〜当サイトの換算)</li>
+<li><strong>HT-5500 の精度には手ぶれが含まれず、接触式は接触子の滑りが加わる。</strong></li>
+<li><strong>RM-2000 のオートパワーオフは3分・解除不可。</strong></li>
+</ul>
+
+<div class="sources"><span class="src-title">情報の根拠</span>
+<ul>
+<li>小野測器の製品名・検出方式・回転速度測定範囲・反射マーク数と測定範囲・測定単位・測定精度とその注記・検出距離・測定時間・表示更新時間・データホールド・メモリー・周速度測定範囲・オプション・電源・連続使用時間・電池寿命・使用温度範囲・質量・外形寸法・付属品・価格欄(空欄)は、<strong>株式会社小野測器 公式サイト</strong>の製品ページ: <a href="https://www.onosokki.com/ja-jp/products/sensors-measurement-equipment/rpm-speed/ht4200?lang=ja-jp" rel="nofollow noopener" target="_blank">HT-4200</a>／<a href="https://www.onosokki.com/ja-jp/products/sensors-measurement-equipment/rpm-speed/ht3200?lang=ja-jp" rel="nofollow noopener" target="_blank">HT-3200</a>／<a href="https://www.onosokki.com/ja-jp/products/sensors-measurement-equipment/rpm-speed/ht5500?lang=ja-jp" rel="nofollow noopener" target="_blank">HT-5500</a>、および<a href="https://www.onosokki.com/ja-jp/products/sensors-measurement-equipment/rpm-speed/rotation-machinery-overview/handheld-tachometer-overview?lang=ja-jp" rel="nofollow noopener" target="_blank">ハンディタコメーター(回転計)概要</a>の注意書き・付属品欄(2026-11-30 確認)。</li>
+<li>カスタムの製品名・測定範囲・分解能・確度・サンプリング・測定距離・オートパワーオフ・使用温湿度・電源・電池寿命・寸法・重量・付属品・校正・接触式アダプタの内容物・標準価格は、<strong>株式会社カスタム 公式サイト</strong>の製品ページ: <a href="https://www.kk-custom.co.jp/industrial/RM-01U.html" rel="nofollow noopener" target="_blank">デジタル回転計 RM-01U</a>／<a href="https://www.kk-custom.co.jp/industrial/RM-2000.html" rel="nofollow noopener" target="_blank">デジタル回転計 RM-2000</a>／<a href="https://www.kk-custom.co.jp/industrial/RM-10.html" rel="nofollow noopener" target="_blank">接触式アダプタ RM-10</a>(2026-11-30 確認)。</li>
+<li>マザーツールの製品名・測定範囲・分解能・精度・検出距離・サンプリング・機能・インターフェース・使用環境・電源・電池寿命・サイズ・付属品・希望小売価格は、<strong>株式会社マザーツール 公式サイト</strong>の製品ページ: <a href="https://www.mothertool.co.jp/products/dt-2230/" rel="nofollow noopener" target="_blank">デジタル回転計 DT-2230</a>(2026-11-30 確認)。</li>
+<li>「」の中は、製品ページの文をそのまま示したものです。表の中では要点を短くしています。原文は各ページで確認してください。</li>
+<li>⚠ <strong>公式ページから確認できなかった項目:</strong> 小野測器3機種の価格(価格欄が空欄)、RM-01U の測定距離、DT-2230 の質量、HT-5500・DT-2230 のオートパワーオフ、RM-2000 のサンプリングが1秒と10秒に分かれる条件、DT-2230 の検出距離の条件(反射テープ10mm四方・1,800RPM)以外での値、手ぶれによる誤差の大きさ、温度による誤差、HT-4200 で反射マーク数の設定と貼った枚数が違うときの表示、カスタム・マザーツール機の範囲外のときの表示。<strong>これらは記載していません。</strong>取扱説明書と公式Q&Aは今回開いていません。</li>
+<li>⚠ <strong>HIOKI・ライン精機・シンワ測定のハンディ回転計は、今回の調査では公式の製品ページを確認できていないため比較に入れていません。</strong></li>
+<li>1,800 r/minでの精度の幅は、製品ページの精度と分解能から当サイトが計算したもので、メーカーの表記ではありません。</li>
+<li>当サイトは実機を使用した体験を装った表現を用いません(<a href="/about">編集方針</a>)。</li>
+</ul></div><aside class="quote-block">
+  <p class="quote-title">現場でまとめて要るなら、見積を取れます</p>
+  <p class="quote-lead">当サイトの運営元は機械工具の商社です。この記事で扱ったハンディ回転計(タコメーター)は、<strong>機種が決まっていなくても、用途と本数を書いていただければ</strong>見積をお出しします。法人・個人事業主のお客様が対象です。型番が決まっている場合は、型番と数量だけで結構です。</p>
+  <div class="quote-ctas"><a class="quote-cta" href="mailto:nks.taichi@gmail.com?subject=%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%28%E5%B7%A5%E5%85%B7%E3%81%88%E3%82%89%E3%81%B3%E5%A0%82%20/%20kaitenkei-hakarenai%29&amp;body=%E5%B7%A5%E5%85%B7%E3%81%88%E3%82%89%E3%81%B3%E5%A0%82%E3%81%AE%E8%A8%98%E4%BA%8B%E3%82%92%E8%A6%8B%E3%81%A6%E3%80%81%E8%A6%8B%E7%A9%8D%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E2%96%A0%20%E5%93%81%E5%90%8D%E3%83%BB%E5%9E%8B%E7%95%AA%28%E5%88%86%E3%81%8B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A7%29%0A%0A%E2%96%A0%20%E6%95%B0%E9%87%8F%0A%0A%E2%96%A0%20%E5%B8%8C%E6%9C%9B%E7%B4%8D%E6%9C%9F%0A%0A%E2%96%A0%20%E3%81%8A%E5%B1%8A%E3%81%91%E5%85%88%28%E9%83%BD%E9%81%93%E5%BA%9C%E7%9C%8C%E3%81%A0%E3%81%91%E3%81%A7%E3%82%82%E5%8F%AF%29%0A%0A%E2%96%A0%20%E5%BE%A1%E7%A4%BE%E5%90%8D%E3%83%BB%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E5%90%8D%E3%83%BB%E3%81%94%E9%80%A3%E7%B5%A1%E5%85%88%0A%0A%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%0A%E5%8F%82%E7%85%A7%E3%81%97%E3%81%9F%E8%A8%98%E4%BA%8B%3A%20%E5%9B%9E%E8%BB%A2%E8%A8%88%E3%81%A7%E5%9B%9E%E8%BB%A2%E6%95%B0%E3%81%8C%E6%B8%AC%E3%82%8C%E3%81%AA%E3%81%84%E5%8E%9F%E5%9B%A0%EF%BD%9C%E4%B8%8B%E9%99%90%E3%81%A8%E6%A4%9C%E5%87%BA%E8%B7%9D%E9%9B%A2%E3%81%AE%E5%B7%AE%0Ahttps%3A//kougu-erabido.vercel.app/kaitenkei-hakarenai%0A">メールで見積を依頼する</a></div>
+  <p class="quote-note">見積は無料です。金額・納期は、お問い合わせの内容を確認したうえでお返事にてご案内します。
+  この場で在庫・価格・納期をお約束するものではありません。</p>
+</aside><aside class="shop-block">
+  <span class="pr-tag">PR</span>
+  <p class="shop-lead">この記事で扱ったハンディ回転計(タコメーター)を実際に探す場合はこちらから。
+  価格と在庫は変動するため、最新の情報は販売サイトでご確認ください。</p>
+  <div class="shop-ctas"><a class="shop-cta shop-rakuten" href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%BB%A2%E8%A8%88%20%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank">楽天市場で「デジタル回転計 ハンディ」を見る</a><a class="shop-cta shop-amazon" href="https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%9B%9E%E8%BB%A2%E8%A8%88%20%E3%83%8F%E3%83%B3%E3%83%87%E3%82%A3&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank">Amazonで「デジタル回転計 ハンディ」を見る</a></div>
+  <p class="shop-note">上記リンクは広告(アフィリエイト)です。リンク経由での購入により当サイトに紹介料が発生する場合がありますが、
+  掲載内容の選定・評価は紹介料の有無とは無関係に、メーカー公式スペックに基づいて行っています。</p>
+</aside></article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>当サイトは、規格・メーカー公式スペック等の一次情報に基づいて工具の選び方を解説するサイトです。実機の使用体験を装ったレビューは掲載していません。</p>
+    <p>当サイトはアフィリエイトプログラムに参加しており、記事内のリンクを経由した購入により報酬を得ることがあります。広告リンクには「PR」表記を行っています。</p>
+    <p>Amazonのアソシエイトとして、工具えらび堂は適格販売により収入を得ています。</p>
+    <nav><a href="/about">運営者情報</a> ／ <a href="/advertise">広告掲載のご案内</a> ／ <a href="/privacy">プライバシーポリシー</a></nav>
+    <nav class="sister-sites">姉妹サイト: <a href="https://seido-web.vercel.app">星導 -Seido-</a> ／ <a href="https://seal-generator.vercel.app">会社印ジェネレーター</a> ／ <a href="https://invoice-tool-kohl.vercel.app">請求書作成ツール</a></nav>
+    <p>&copy; 2026 工具えらび堂</p>
+  </div>
+</footer>
+<script src="/assets/sort.js"></script>
+<!-- アクセス計測(Vercel Web Analytics)。静的サイトなので公式の script タグ方式を使う。
+     Vercel 側で Web Analytics を有効にするまで /_vercel/insights/script.js は 404 を返し、
+     その間このタグは何も送らない。ページの表示には影響しない(defer・失敗しても無視される)。 -->
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
