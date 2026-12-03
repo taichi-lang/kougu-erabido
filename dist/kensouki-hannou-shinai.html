@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>検相器が反応しない・逆相と出る原因｜電線径と電圧の差 | 工具えらび堂</title>
+<meta name="description" content="検相器が反応しない、クリップが太い線に掛からない、逆相と出るのはなぜ?日置電機・共立電気計器の5機種の接続できる電線の外径、動作電圧の下限、方式(非接触/接触)、読めない線の注記を公式値で並べ、確かめる順番と選び直し方を整理します。">
+<meta name="google-site-verification" content="fPGxypaCp2QvXPFkW9chnTXoec4QW44WGpv4LwKJw0M">
+<link rel="canonical" href="https://kougu-erabido.vercel.app/kensouki-hannou-shinai">
+<meta property="og:title" content="検相器が反応しない・逆相と出る原因｜電線径と電圧の差 | 工具えらび堂">
+<meta property="og:description" content="検相器が反応しない、クリップが太い線に掛からない、逆相と出るのはなぜ?日置電機・共立電気計器の5機種の接続できる電線の外径、動作電圧の下限、方式(非接触/接触)、読めない線の注記を公式値で並べ、確かめる順番と選び直し方を整理します。">
+<meta property="og:url" content="https://kougu-erabido.vercel.app/kensouki-hannou-shinai">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "検相器が反応しない・逆相と出る原因｜電線径と電圧の差",
+      "description": "検相器が反応しない、クリップが太い線に掛からない、逆相と出るのはなぜ?日置電機・共立電気計器の5機種の接続できる電線の外径、動作電圧の下限、方式(非接触/接触)、読めない線の注記を公式値で並べ、確かめる順番と選び直し方を整理します。",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "ja",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://kougu-erabido.vercel.app/kensouki-hannou-shinai"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "中村太一"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "工具えらび堂",
+        "url": "https://kougu-erabido.vercel.app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://kougu-erabido.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "検相器が反応しない・逆相と出る原因｜電線径と電圧の差",
+          "item": "https://kougu-erabido.vercel.app/kensouki-hannou-shinai"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">工具えらび堂</a>
+    <p class="site-desc">規格と公式スペックで選ぶ、誠実な工具選定ガイド</p>
+  </div>
+</header>
+<main class="wrap">
+<nav class="breadcrumb"><a href="/">ホーム</a> &rsaquo; <span>検相器が反応しない・逆相と出る原因｜電線径と電圧の差</span></nav>
+<p class="article-meta">更新日: 2026-12-03 ／ カテゴリ: 比較・選定</p>
+<article><h1>検相器が反応しない・逆相と出る原因｜電線径と電圧の差</h1><p>三相の配線に検相器を付けたのに、ランプが点かない・ブザーが鳴らない。太い幹線にクリップを掛けようとしたら閉じない。モーターは正しく回っているのに「逆相」と出る。この記事は、そうした場面で<strong>検相器の「接続できる電線の外径」「動作電圧の範囲」「方式(非接触か接触か)」「つなぐ順番」のどこに原因があるのか</strong>を切り分け、必要なら現場の線に合う機種を選び直すためのものです。</p>
+
+<p>比較に使うのは、日置電機の3機種と共立電気計器の2機種です。両社とも、検相器の製品ページに<strong>接続できる電線の外径(仕上り外径)と動作電圧の範囲</strong>を書いていて、「どの太さの線に、どの電圧の回路で使えるか」を公式の表記だけでたどれるためです。当サイトが検相して確かめた記録ではありません。</p>
+
+<div class="point-box"><span class="pb-title">先に結論</span>
+<ul>
+<li><strong>同じ非接触の検相器でも、掛けられる電線の外径は機種で大きく違う。</strong>公式の仕上り外径は、PD3129 が φ2.4〜17mm、PD3129-10 が φ7〜40mm、PD3259-50 が φ6〜30mm、KEW 8035 が φ2.4〜30mm</li>
+<li><strong>太い線用は、細い線に向かない。</strong>PD3129-10 の下限は φ7mm、PD3259-50 は φ6mm。これより細い線は公式の接続可能導体径の外になる</li>
+<li><strong>動作電圧には下限がある。</strong>PD3129・PD3129-10・KEW 8035 は AC70V から、PD3259-50 は三相 AC90.0V から、接触式の KEW 8031F は三相 AC110V から</li>
+<li><strong>読みにくい線がある。</strong>PD3259-50 は、多芯・被覆が厚い・汚れたケーブルは正確に測定できないおそれがあり、シールド電線は不可、と公式に注記している</li>
+<li><strong>「逆相」と出たら、まずクリップをつないだ順番を見る。</strong>検相器は、つないだ順番どおりに相順を判定するのが一般的な仕組みで、R・S・T の取り違えでも逆相の表示になることがある</li>
+<li><strong>表示が途中で消えたら、オートパワーオフと電池。</strong>PD3129 系は電源投入から約15分、KEW 8035 は約10分で電源が切れると公式にある</li>
+</ul></div>
+
+<h2>反応しない・逆相と出る原因を切り分ける</h2>
+
+<p>「反応しない」「おかしい」には、場面がいくつも混ざっています。疑う所が違うので、先に分けます。</p>
+
+<div class="table-wrap">
+<table class="plain-table">
+<tr><th>症状</th><th>疑う項目</th><th>確かめること</th></tr>
+<tr><td>クリップが閉じない・太い線に掛からない</td><td><strong>電線の外径が、接続可能導体径の上限を超えている</strong></td><td>線の仕上り外径(被覆を含む太さ)と、機種の上限(φ17mm・φ30mm・φ40mm)</td></tr>
+<tr><td>細い線でランプが点かない・表示が不安定</td><td><strong>電線の外径が、接続可能導体径の下限より細い</strong></td><td>PD3129-10(下限φ7mm)・PD3259-50(下限φ6mm)を細い線に使っていないか</td></tr>
+<tr><td>どの線に掛けても反応しない</td><td><strong>回路の電圧が動作電圧の下限より低い/電池/オートパワーオフ</strong></td><td>回路の電圧と下限(AC70V・AC90V・AC110V)。電池消耗のランプ点滅。電源を入れてからの経過時間</td></tr>
+<tr><td>ケーブルの上から掛けたら表示がおかしい</td><td><strong>多芯ケーブル・被覆の厚い線・シールド電線に掛けている</strong></td><td>1本ずつの絶縁電線に掛けているか。PD3259-50 の公式注記</td></tr>
+<tr><td>正しいはずなのに「逆相」と出る</td><td><strong>クリップをつないだ順番の取り違え</strong></td><td>赤・白・青などのクリップを、どの相の線につないだか</td></tr>
+<tr><td>単相3線の回路で相順が出ない</td><td><strong>そもそも三相用の表示</strong></td><td>PD3259-50 は単相3線を測ると電圧値のみの表示と公式にある</td></tr>
+</table>
+</div>
+
+<p>この記事の前半は、検索した理由にあたる「なぜ反応しないか」に答えます。後半は、<strong>次に同じことが起きないように、現場の線と回路に合わせて機種をどう選ぶか</strong>を扱います。</p>
+
+<h2>理由1: 電線の外径が、接続できる範囲から外れている</h2>
+
+<p>非接触の検相器は、電線の被覆の上からクリップで挟んで使います。クリップで挟める太さには上限と下限があり、公式には<strong>「接続可能導体径」「被測定導体径」</strong>として仕上り外径(被覆を含めた電線の太さ)で書かれています。4機種の公式値を並べると次のとおりです。</p>
+
+<div class="table-wrap">
+<table class="plain-table">
+<tr><th>機種</th><th>仕上り外径(公式)</th><th>導体公称断面積の目安(公式)</th></tr>
+<tr><td>日置 PD3129</td><td>φ2.4〜17mm</td><td>2〜100mm²(IV・HIV 2〜100mm²、CV 2〜60mm²)</td></tr>
+<tr><td>日置 PD3129-10</td><td><strong>φ7〜40mm</strong></td><td>14〜500mm²(IV・HIV 14〜500mm²、CV 3.5〜500mm²)</td></tr>
+<tr><td>日置 PD3259-50</td><td>φ6〜30mm</td><td>IV 8〜325mm²相当、CV 2〜250mm²相当</td></tr>
+<tr><td>共立 KEW 8035</td><td>φ2.4〜30mm</td><td>2〜325mm²(IV)</td></tr>
+</table>
+</div>
+<p class="price-disclaimer">日置電機・共立電気計器 公式サイトの各製品ページの仕様欄の記載です。接触式の KEW 8031F はワニグチクリップ・プローブを端子につなぐ方式で、電線の外径の欄はありません。</p>
+
+<p>上限がいちばん大きいのは PD3129-10 の <strong>φ40mm</strong> です。そのかわり、下限も <strong>φ7mm</strong> と大きく、細い線は接続可能導体径の外になります。反対に PD3129 は細い線(φ2.4mm)から使えますが、上限は φ17mm です。<strong>「太い線で閉じない」と「細い線で反応しない」は、同じ「範囲の外」が逆向きに出たもの</strong>です。</p>
+
+<p>同じ断面積でも、IV と CV では外径が違います。PD3129 の公式値が「IV・HIV は 100mm² まで、CV は 60mm² まで」と分けて書かれているのはこのためで、<strong>選ぶときは mm² ではなく、実際の線の仕上り外径で上限と比べる</strong>のが確実です。太い CV 線の外径と工具の口径の関係は、<a href="/cable-cutter-kirenai">ケーブルカッターで切れない原因</a>でも同じ考え方で整理しています。</p>
+
+<h2>理由2: 回路の電圧が、動作電圧の下限より低い</h2>
+
+<p>検相器には、反応し始める電圧の下限があります。公式の動作電圧範囲(測定電圧範囲)は次のとおりです。</p>
+
+<div class="table-wrap">
+<table class="plain-table">
+<tr><th>機種</th><th>方式(公式)</th><th>動作電圧範囲(公式)</th><th>周波数(公式)</th></tr>
+<tr><td>日置 PD3129</td><td>静電誘導式</td><td>AC70V〜600V(正弦波, 連続)</td><td>45Hz〜66Hz</td></tr>
+<tr><td>日置 PD3129-10</td><td>静電誘導式</td><td>AC70V〜<strong>1000V</strong>(正弦波, 連続)</td><td>45Hz〜66Hz</td></tr>
+<tr><td>日置 PD3259-50</td><td>非接触(被覆電線を挟む)</td><td>三相 AC90.0V〜520.0V</td><td>45Hz〜66Hz</td></tr>
+<tr><td>共立 KEW 8035</td><td>静電誘導方式</td><td>三相 AC70〜<strong>1000V</strong>(正弦波、連続)</td><td>45〜66Hz</td></tr>
+<tr><td>共立 KEW 8031F</td><td>端子に接続(ワニグチクリップ・プローブ)</td><td>三相 <strong>AC110</strong>〜600V</td><td>50/60Hz</td></tr>
+</table>
+</div>
+<p class="price-disclaimer">日置電機・共立電気計器 公式サイトの各製品ページの仕様欄の記載です。PD3259-50 の欄は「動作電圧範囲」ではなく測定対象の範囲として書かれています。</p>
+
+<p>下限がいちばん高いのは、接触式の KEW 8031F の <strong>AC110V</strong> です。範囲の下限より低い電圧の回路では、反応しない前提で考えます。また、PD3129 系と KEW 8035 の動作電圧範囲には<strong>「正弦波, 連続」</strong>という条件が付いています。波形がこの条件から外れる回路で表示が安定しないときは、条件の外で使っていないかを確かめます。</p>
+
+<p>電圧そのものを数値で確かめる道具はテスター(デジタルマルチメータ)です。テスターの側でのつまずきは<a href="/tester-denryu-hakarenai">テスターで電流が測れない原因</a>で、ファンクションとヒューズの見方を整理しています。電圧がかかっているかどうかだけを知る検電器が反応しない場面は、<a href="/kendenki-hannou-shinai">検電器が反応しない原因</a>で扱っています。検電器は電圧の有無、検相器は三相の相順を見る道具で、目的が違います。</p>
+
+<h2>理由3: 多芯ケーブル・厚い被覆・シールド電線に掛けている</h2>
+
+<p>非接触の検相器は、一般に、1本ずつの絶縁電線に掛けて使います。日置電機は PD3259-50 の仕様欄で、読みにくい線を具体的に挙げています。</p>
+
+<ul>
+<li><strong>公式の注記(PD3259-50):</strong> 多芯のケーブルや被覆が厚いケーブル、汚れたケーブルは、正確に測定できないおそれがある</li>
+<li><strong>測定対象(PD3259-50):</strong> 被覆電線(IV、CV 相当)と金属部。<strong>シールド電線は不可</strong></li>
+<li><strong>KEW 8035 の被測定導体:</strong> 仕上がり外径 φ2.4〜30mm の「絶縁電線」</li>
+</ul>
+
+<p>3心の CV ケーブルのように、1本の外装の中に3相がまとまっている線は、外装の上から1相だけを挟むことができません。多芯ケーブルは、外装をむいた先の1本ずつの線や、端子の近くで1本ずつに分かれた所で掛けるのが一般的です。PD3129・PD3129-10・KEW 8035 の製品ページには、多芯・シールド電線についての同じ注記は見当たりません。</p>
+
+<h2>理由4: 「逆相」と出る — つなぐ順番と、本当の逆相</h2>
+
+<p>検相器は、3本のクリップ(またはコード)をつないだ順番を基準に、その順で電圧が回っているかどうかを判定する、と一般に説明されます。そのため、<strong>クリップの色と相の対応を取り違えると、配線が正しくても「逆相」と表示される</strong>ことがあります。公式の表記では、KEW 8031F の測定コードは R が赤・S が白・T が青で、PD3259-50 には色分け用のカラークリップ(赤・青・黄・白)が付属します。</p>
+
+<p>逆相の表示は機種ごとに次のように公表されています。</p>
+
+<ul>
+<li><strong>PD3129・PD3129-10:</strong> 正相は矢印ランプ点灯・相順ランプが時計回り・ブザー断続音。逆相は矢印ランプ消灯・反時計回り・ブザー連続音</li>
+<li><strong>PD3259-50:</strong> バックライトの色とブザー音で正相・逆相を表示。相順・接地相・三相電圧値を同じ画面に表示</li>
+<li><strong>KEW 8035:</strong> 正相は緑色 LED が右回り・断続音、逆相は赤色 LED が左回り・連続音</li>
+<li><strong>KEW 8031F:</strong> 回転ディスクが正相で時計回り、逆相で反時計回り</li>
+</ul>
+
+<p>つなぐ順番を確かめても逆相と出るなら、検相器の表示どおり、回路の側が逆相の可能性があります。三相モーターは相順で回る向きが変わると一般に説明され、検相器はそれを確かめるための道具です。<strong>配線を入れ替えるかどうかの判断と作業は、この記事では扱いません。</strong></p>
+
+<h2>理由5: 電池・オートパワーオフ・連続使用の制限</h2>
+
+<p>どの線に掛けても反応しない、途中で表示が消えたときは、検相器の側を疑います。</p>
+
+<ul>
+<li><strong>PD3129・PD3129-10:</strong> 単3形アルカリ乾電池×2、連続使用時間 約200時間。電池消耗時は ON ランプが点滅。<strong>電源投入後 約15分でオートパワーオフ</strong></li>
+<li><strong>PD3259-50:</strong> 単3形アルカリ乾電池×4、連続使用時間 5h(バックライトオフ・待機状態)。電池消耗警告あり</li>
+<li><strong>KEW 8035:</strong> 単3形アルカリ乾電池×4、連続使用可能時間 約80時間。電池消耗時は電源 LED が点滅。<strong>オートパワーオフ 約10分</strong></li>
+<li><strong>KEW 8031F:</strong> 測定対象物から給電するため<strong>電池は不要</strong>。そのかわり、<strong>AC501V以上では連続使用可能時間が5分以内</strong>。ヒューズは 0.5A/600V(本体付属品にヒューズ 8923)</li>
+</ul>
+
+<p>KEW 8031F は電池が要らないかわりに、回路から給電されないと動きません。下限の AC110V より低い回路や、ヒューズが切れている場合は反応しないと考えられます(ヒューズの点検方法は取扱説明書に従ってください)。</p>
+
+<h2>公式の仕様の一覧</h2>
+
+<div class="sort-bar" role="group" aria-label="並び替え">
+  <span class="sort-label">並び替え:</span>
+  <button class="sort-btn" data-key="price">価格</button>
+  <button class="sort-btn" data-key="feature">スペック</button>
+  <button class="sort-btn" data-key="maker">メーカー</button>
+</div>
+<div class="table-wrap">
+  <table class="product-table" id="product-table">
+    <thead><tr><th>メーカー</th><th>型番</th><th>スペック分類</th><th>詳細スペック</th><th>実勢価格目安</th><th>販売店</th></tr></thead>
+    <tbody>
+      <tr data-price="0" data-maker="日置電機" data-feature="静電誘導式(金属非接触)。動作電圧 AC70〜600V。仕上り外径φ2.4〜17mm(導体公称断面積2〜100mm²)。正相は矢印ランプ点灯と断続音、逆相は連続音。200g">
+        <td class="td-maker">日置電機</td>
+        <td class="td-model">検相器 PD3129</td>
+        <td><span class="feature-tag">静電誘導式(金属非接触)。動作電圧 AC70〜600V。仕上り外径φ2.4〜17mm(導体公称断面積2〜100mm²)。正相は矢印ランプ点灯と断続音、逆相は連続音。200g</span></td>
+        <td class="td-spec">機能 検相(正相, 逆相)/電圧検出方式 静電誘導式/動作電圧範囲 AC70V〜600V(正弦波, 連続)/使用周波数範囲 45Hz〜66Hz/接続可能導体径 仕上り外径φ2.4〜17mm(導体公称断面積2〜100mm²)まで、IV・HIVケーブル 2〜100mm²、CVケーブル 2〜60mm²/表示 [正相]矢印ランプ点灯・相順ランプ4灯順次点滅(時計回り)・ブザー断続音、[逆相]矢印ランプ消灯・相順ランプ4灯順次点滅(反時計回り)・ブザー連続音/電池チェック 電池消耗時はONランプ点滅/オートパワーオフ 電源投入後約15分/電源 単3形アルカリ乾電池(LR6)×2、連続使用時間 約200時間/寸法・質量 70W×75H×30Dmm、200g、ケーブル長0.7m/CAT III 600V/欠相の表示 公式表記を確認できていないため記載しない/価格 公式表記なし</td>
+        <td class="td-price">実売価格は未調査<span class="price-note">日置電機の公式製品ページに価格の欄がなく、価格は載せていない(公式表記なし・調査日2026-12-03)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%97%A5%E7%BD%AE%E9%9B%BB%E6%A9%9F%20%E6%A4%9C%E7%9B%B8%E5%99%A8%20PD3129%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E6%97%A5%E7%BD%AE%E9%9B%BB%E6%A9%9F%20%E6%A4%9C%E7%9B%B8%E5%99%A8%20PD3129&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="0" data-maker="日置電機" data-feature="静電誘導式(金属非接触)のワイドクリップ。動作電圧 AC70〜1000V。仕上り外径φ7〜40mm(14〜500mm²)。細い線(φ7mm未満)は接続可能導体径の外。240g">
+        <td class="td-maker">日置電機</td>
+        <td class="td-model">検相器 PD3129-10(ワイドクリップ)</td>
+        <td><span class="feature-tag">静電誘導式(金属非接触)のワイドクリップ。動作電圧 AC70〜1000V。仕上り外径φ7〜40mm(14〜500mm²)。細い線(φ7mm未満)は接続可能導体径の外。240g</span></td>
+        <td class="td-spec">機能 検相(正相、逆相)/電圧検出方式 静電誘導式/動作電圧範囲 AC70V〜1000V(正弦波, 連続)/使用周波数範囲 45Hz〜66Hz/接続可能導体径 仕上り外径φ7〜40mm(導体公称断面積14〜500mm²)まで、IV・HIVケーブル 14〜500mm²、CVケーブル 3.5〜500mm²/表示 PD3129と同じ(正相 矢印ランプ点灯・断続音、逆相 矢印ランプ消灯・連続音)/電池チェック 電池消耗時はONランプ点滅/オートパワーオフ 電源投入後約15分/電源 単3形アルカリ乾電池(LR6)×2、連続使用時間 約200時間/寸法・質量 70W×75H×30Dmm、240g、ケーブル長0.7m/CAT IV 600V, CAT III 1000V/欠相の表示 公式表記を確認できていないため記載しない/価格 公式表記なし</td>
+        <td class="td-price">実売価格は未調査<span class="price-note">日置電機の公式製品ページに価格の欄がなく、価格は載せていない(公式表記なし・調査日2026-12-03)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%97%A5%E7%BD%AE%E9%9B%BB%E6%A9%9F%20%E6%A4%9C%E7%9B%B8%E5%99%A8%20PD3129-10%28%E3%83%AF%E3%82%A4%E3%83%89%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%29%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E6%97%A5%E7%BD%AE%E9%9B%BB%E6%A9%9F%20%E6%A4%9C%E7%9B%B8%E5%99%A8%20PD3129-10%28%E3%83%AF%E3%82%A4%E3%83%89%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%29&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="0" data-maker="日置電機" data-feature="検相と三相電圧(線間・対地間)の測定を同時に表示。三相AC90.0〜520.0V。仕上り外径φ6〜30mm。多芯・被覆が厚い・汚れたケーブルは正確に測れないおそれ、シールド電線不可と公式注記。590g">
+        <td class="td-maker">日置電機</td>
+        <td class="td-model">電圧計付検相器 PD3259-50</td>
+        <td><span class="feature-tag">検相と三相電圧(線間・対地間)の測定を同時に表示。三相AC90.0〜520.0V。仕上り外径φ6〜30mm。多芯・被覆が厚い・汚れたケーブルは正確に測れないおそれ、シールド電線不可と公式注記。590g</span></td>
+        <td class="td-spec">検相機能 正相, 逆相(三相3線, 三相4線)、欠相予測機能、接地相を予測(三相3線)/測定項目 三相交流電圧(線間電圧, 対地間電圧)、周波数/電圧測定確度 ±2.0%rdg.±8dgt./周波数測定確度 ±0.5%rdg.±1dgt./応答時間 3秒以下/測定対象 被覆電線(IV, CV相当)、金属部、シールド電線不可/測定範囲 三相AC90.0V〜520.0V(45Hz〜66Hz)/接続可能導体径 仕上り外径φ6mm〜30mm、IV電線 8〜325mm²相当、CV電線 2〜250mm²相当/公式注記 多芯のケーブルや被覆が厚いケーブル、汚れたケーブルは正確に測定できないおそれ、単相3線を測定すると電圧値のみ表示/対地間最大定格電圧 AC600V(CAT IV)/防じん・防水性 本体(電圧センサ部を除く)IP54/電源 単3形アルカリ乾電池(LR6)×4、連続使用時間 5h(バックライトオフ・待機状態・Z3210未装着)/寸法・質量 84W×146H×46Dmm、590g(電池装着時)、ケーブル長0.5m/価格 公式表記なし</td>
+        <td class="td-price">実売価格は未調査<span class="price-note">日置電機の公式製品ページに価格の欄がなく、価格は載せていない(公式表記なし・調査日2026-12-03)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%97%A5%E7%BD%AE%E9%9B%BB%E6%A9%9F%20%E9%9B%BB%E5%9C%A7%E8%A8%88%E4%BB%98%E6%A4%9C%E7%9B%B8%E5%99%A8%20PD3259-50%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E6%97%A5%E7%BD%AE%E9%9B%BB%E6%A9%9F%20%E9%9B%BB%E5%9C%A7%E8%A8%88%E4%BB%98%E6%A4%9C%E7%9B%B8%E5%99%A8%20PD3259-50&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="27000" data-maker="共立電気計器" data-feature="静電誘導方式(被覆の上から測定)。三相AC70〜1000V。仕上がり外径φ2.4〜30mm(2〜325mm² IV)。相順・欠相の有無・デルタ結線時の接地相をLEDとブザーで表示。約380g">
+        <td class="td-maker">共立電気計器</td>
+        <td class="td-model">非接触検相器 KEW 8035</td>
+        <td><span class="feature-tag">静電誘導方式(被覆の上から測定)。三相AC70〜1000V。仕上がり外径φ2.4〜30mm(2〜325mm² IV)。相順・欠相の有無・デルタ結線時の接地相をLEDとブザーで表示。約380g</span></td>
+        <td class="td-spec">測定機能 検相(正相、逆相)、欠相の有無および接地相確認/測定原理 静電誘導方式/測定電圧範囲 三相電源AC70〜1000V(正弦波、連続)/被測定導体径 仕上がり外径φ2.4〜30mmの絶縁電線(2〜325mm² IV)/測定周波数範囲 45〜66Hz/検相表示 正相は回転矢印緑色LED右回り・正相文字緑色LED・ブザー断続音、逆相は回転矢印赤色LED左回り・逆相文字赤色LED・ブザー連続音/電池電圧警告 電池消耗時は電源LED点滅/使用温湿度範囲 −10〜50℃、80%(結露のないこと)/適合規格 IEC 61010-1 CAT Ⅳ 600V/CAT Ⅲ 1000V/使用電池 単3形アルカリ乾電池 LR6×4、連続使用可能時間 約80時間(オートパワーオフ約10分)/測定コード 約70cm/外形寸法 112(L)×61(W)×36(D)mm/質量 約380g/公式製品ページに表示の価格 27,000円(税込29,700円)</td>
+        <td class="td-price">27,000円<span class="price-note">価格の目安・調査日2026-12-03。共立電気計器の公式製品ページに表示の価格(税別)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%85%B1%E7%AB%8B%E9%9B%BB%E6%B0%97%E8%A8%88%E5%99%A8%20%E9%9D%9E%E6%8E%A5%E8%A7%A6%E6%A4%9C%E7%9B%B8%E5%99%A8%20KEW%208035%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E5%85%B1%E7%AB%8B%E9%9B%BB%E6%B0%97%E8%A8%88%E5%99%A8%20%E9%9D%9E%E6%8E%A5%E8%A7%A6%E6%A4%9C%E7%9B%B8%E5%99%A8%20KEW%208035&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+      <tr data-price="15000" data-maker="共立電気計器" data-feature="ワニグチクリップ・プローブを端子に接続する方式。三相AC110〜600V。相順は回転ディスク、欠相はLED3灯。測定対象から給電するため電池不要。AC501V以上は5分以内。約350g(コード除く)">
+        <td class="td-maker">共立電気計器</td>
+        <td class="td-model">検相器 KEW 8031F</td>
+        <td><span class="feature-tag">ワニグチクリップ・プローブを端子に接続する方式。三相AC110〜600V。相順は回転ディスク、欠相はLED3灯。測定対象から給電するため電池不要。AC501V以上は5分以内。約350g(コード除く)</span></td>
+        <td class="td-spec">測定電圧範囲 三相AC110〜600V(50/60Hz)/接続 ワニグチクリップとプローブ(取り換え可能、プローブ先端ピンの長さは変更不可)/表示 相順は回転ディスク(正相 時計回り、逆相 反時計回り)、欠相は3つのLED/電源 測定対象物より給電(バッテリー不要)/連続使用可能時間 AC501V以上 5分以内/ヒューズ 0.5A/600V/適合規格 IEC 61010-1 CAT Ⅳ 300V、CAT Ⅲ 600V/外形寸法 106(L)×75(W)×40(D)mm/質量 約350g(コード除く)/測定コード 1.3m(R 赤、S 白、T 青)/使用温度範囲 公式表記を確認できていないため記載しない/公式製品ページに表示の価格 15,000円(税込16,500円)</td>
+        <td class="td-price">15,000円<span class="price-note">価格の目安・調査日2026-12-03。共立電気計器の公式製品ページに表示の価格(税別)。実売価格は調べていない</span></td>
+        <td><a href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%85%B1%E7%AB%8B%E9%9B%BB%E6%B0%97%E8%A8%88%E5%99%A8%20%E6%A4%9C%E7%9B%B8%E5%99%A8%20KEW%208031F%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank" class="shop-link">楽天市場</a><a href="https://www.amazon.co.jp/s?k=%E5%85%B1%E7%AB%8B%E9%9B%BB%E6%B0%97%E8%A8%88%E5%99%A8%20%E6%A4%9C%E7%9B%B8%E5%99%A8%20KEW%208031F&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank" class="shop-link">Amazon</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p class="price-disclaimer">※ 価格は編集部調査による目安(記事更新日時点)です。実際の販売価格は店舗・時期により変動します。スペックは各メーカー公式サイトの公表値に基づきます。</p>
+
+<p>値の出典は、日置電機・共立電気計器 公式サイトの各製品ページの仕様欄・特長欄です。<strong>日置電機の3機種は製品ページに価格の欄がなく、価格は「公式表記なし」</strong>としています。共立電気計器の2機種の価格は製品ページに表示されていた価格(税別)で、実売価格は調べていません。<strong>PD3129・PD3129-10 の欠相の表示、KEW 8031F の使用温度範囲</strong>は、公式表記を確認できていないため記載していません。</p>
+
+<h2>現場の線から機種を選ぶ</h2>
+
+<p>公式の仕上り外径・動作電圧・機能を、確かめたい線と回路の側から並べ直すと次のようになります。</p>
+
+<div class="table-wrap">
+<table class="plain-table">
+<tr><th>確かめたい線・回路</th><th>公式の表記から選べる機種</th><th>公式の表記で見ておくこと</th></tr>
+<tr><td>細い線(φ2.4mm〜)から中くらいの線まで</td><td><strong>PD3129</strong>(φ2.4〜17mm)</td><td>CV は 60mm² まで。上限 AC600V</td></tr>
+<tr><td>太い幹線(〜φ40mm)</td><td><strong>PD3129-10</strong>(φ7〜40mm)</td><td>φ7mm 未満の細い線は範囲外</td></tr>
+<tr><td>細い線から太い線まで1台で、欠相・接地相も見たい</td><td><strong>KEW 8035</strong>(φ2.4〜30mm)</td><td>オートパワーオフ 約10分</td></tr>
+<tr><td>相順と同時に三相の電圧値も記録したい</td><td><strong>PD3259-50</strong>(φ6〜30mm、AC90.0〜520.0V)</td><td>多芯・厚い被覆・汚れたケーブルは正確に測れないおそれ。シールド電線不可</td></tr>
+<tr><td>端子に直接つなげる場所で、電池を気にしたくない</td><td><strong>KEW 8031F</strong>(三相 AC110〜600V)</td><td>端子に接続する方式。AC501V以上は5分以内</td></tr>
+</table>
+</div>
+<p class="price-disclaimer">日置電機・共立電気計器 公式サイトの各製品ページの仕様欄・特長欄の記載を要約したものです。</p>
+
+<h2>あわせて確かめる測定</h2>
+
+<p>三相の設備の点検では、検相のほかに絶縁抵抗・接地抵抗・漏れ電流の測定を同じ現場で行うことがあります。それぞれの測定器で「測れない」場面は、<a href="/zetsuen-teikou-hakarenai">絶縁抵抗計で測れない原因</a>、<a href="/setchi-teikou-hakarenai">接地抵抗が測れない原因</a>、<a href="/leak-clamp-hakarenai">漏れ電流がクランプで測れない原因</a>で、公式の測定範囲から整理しています。</p>
+
+<h2>電気工事との境目について</h2>
+
+<p>検相器を付ける先が分電盤や制御盤の中になると、電気工事士の資格が要る作業に当たるかどうか、どの保護具や手順が求められるかが問題になる場面があります。<strong>この記事ではその判断をしません。</strong>作業の前に、専門家や公的な窓口、製品の取扱説明書で確認してください。非接触の機種について、公式の表記は「金属非接触」「被覆電線の上から」の測定で、安全をどこまで保証するかを書いたものではありません。</p>
+
+<h2>買う前の確認手順</h2>
+
+<div class="point-box"><span class="pb-title">この順で確認する</span>
+<ul>
+<li><strong>現場で一番太い線と一番細い線の仕上り外径を測る。</strong>mm² ではなく被覆を含めた外径で、機種の上限・下限と比べる</li>
+<li><strong>回路の電圧を確かめる。</strong>下限は AC70V・AC90V・AC110V、上限は AC520V〜1000V と機種で違う</li>
+<li><strong>掛ける線の種類を確かめる。</strong>多芯ケーブルの外装の上・シールド電線には掛けない前提で、1本ずつに分かれた所を探す</li>
+<li><strong>非接触か、端子に接続するかを決める。</strong>端子に接続する KEW 8031F は電池不要だが、AC501V以上は5分以内</li>
+<li><strong>欠相・接地相・電圧値まで要るかを決める。</strong>欠相・接地相の確認は KEW 8035、欠相予測・接地相の予測は PD3259-50、欠相の確認は KEW 8031F、電圧値は PD3259-50</li>
+<li><strong>「逆相」と出たら、まずクリップの色と相の対応を見直す。</strong></li>
+</ul></div>
+
+<p>電気工事や設備保全の現場で、班ごとに検相器をそろえる場合は、この記事の下の見積依頼から見積を取れます。<strong>現場で一番太い線と一番細い線(例: CV 250mm²・IV 2mm²)、回路の電圧(例: 三相 200V・400V)、非接触か端子接続か、欠相・電圧値の表示が要るか、必要な台数</strong>を書いて送れば、型番が決まっていなくても見積を出せます。圧着端子や工具をあわせて手配する場合は、その型番と数量も書いてもらえると見積が1回で済みます。圧着端子の呼びの読み方は<a href="/atsuchaku-tanshi-yobi-jis-c2805">圧着端子「R1.25-3」の1.25は電線の太さではない</a>で整理しています。</p>
+
+<h2>まとめ</h2>
+
+<ul>
+<li><strong>クリップが掛からない・反応しないなら、まず電線の外径。</strong>PD3129 は φ2.4〜17mm、PD3129-10 は φ7〜40mm、PD3259-50 は φ6〜30mm、KEW 8035 は φ2.4〜30mm</li>
+<li><strong>電圧の下限を見る。</strong>AC70V(PD3129 系・KEW 8035)、AC90.0V(PD3259-50)、AC110V(KEW 8031F)</li>
+<li><strong>多芯・厚い被覆・汚れたケーブル・シールド電線は読みにくい。</strong>PD3259-50 の公式注記。1本ずつに分かれた所で掛ける</li>
+<li><strong>「逆相」と出たら、まずつなぐ順番。</strong>それでも逆相なら、回路の側が逆相の可能性がある</li>
+<li><strong>途中で消えたら、オートパワーオフ(約15分/約10分)と電池。</strong>KEW 8031F は電池不要だが AC501V以上は5分以内</li>
+</ul>
+
+<div class="sources"><span class="src-title">情報の根拠</span>
+<ul>
+<li>PD3129・PD3129-10・PD3259-50 の機能、電圧検出方式、動作電圧範囲・測定範囲、使用周波数範囲、接続可能導体径、表示、電池チェック、オートパワーオフ、電源と連続使用時間、寸法・質量、適合する測定カテゴリ、PD3259-50 の測定対象と注記は、<strong>日置電機株式会社 公式サイトの製品ページ</strong>(<a href="https://www.hioki.com/jp-ja/products/ground-testers/phase/id_5954" rel="nofollow noopener" target="_blank">PD3129</a>／<a href="https://www.hioki.com/jp-ja/products/ground-testers/phase/id_5909" rel="nofollow noopener" target="_blank">PD3129-10</a>／<a href="https://www.hioki.com/jp-ja/products/ground-testers/phase/id_6811" rel="nofollow noopener" target="_blank">PD3259-50</a>)の記載です(2026-12-03 確認)。</li>
+<li>KEW 8035・KEW 8031F の測定機能、測定原理、測定電圧範囲、被測定導体径、測定周波数範囲、検相表示、電池と連続使用可能時間、オートパワーオフ、使用温湿度範囲、適合規格、外形寸法、質量、測定コード、ヒューズ、製品ページに表示の価格は、<strong>共立電気計器株式会社 公式サイトの製品ページ</strong>(<a href="https://www.kew-ltd.co.jp/products/detail/00278/" rel="nofollow noopener" target="_blank">KEW 8035</a>／<a href="https://www.kew-ltd.co.jp/products/detail/01368/" rel="nofollow noopener" target="_blank">KEW 8031F</a>)の記載です(2026-12-03 確認)。</li>
+<li>⚠ 日置電機の3機種の価格は、公式製品ページに価格の欄がないため「公式表記なし」としています。PD3129・PD3129-10 の欠相の表示、KEW 8031F の使用温度範囲、PD3129・PD3129-10・KEW 8035 の多芯・シールド電線についての注記は、公式表記を確認できていないため記載していません(対応・非対応を断定するものではありません)。三和電気計器・マルチ計測器など他社の検相器は調べていません。</li>
+<li>検相器がつないだ順番を基準に相順を判定すること、クリップの取り違えで逆相と表示されうること、三相モーターの回転の向きが相順で変わること、多芯ケーブルは1本ずつに分かれた所で掛けることは、一般的な説明です。メーカーの公式見解として書いているものではありません。使い方は各製品の取扱説明書に従ってください。</li>
+<li>電気工事士の資格の要否や、法令上の義務・保護具については、この記事では判断していません。確認は専門家・公的な窓口・公式資料でお願いします。</li>
+<li>当サイトは実機を使用した体験を装った表現を用いません(<a href="/about">編集方針</a>)。</li>
+</ul></div><aside class="quote-block">
+  <p class="quote-title">現場でまとめて要るなら、見積を取れます</p>
+  <p class="quote-lead">当サイトの運営元は機械工具の商社です。この記事で扱った検相器は、<strong>機種が決まっていなくても、用途と本数を書いていただければ</strong>見積をお出しします。法人・個人事業主のお客様が対象です。型番が決まっている場合は、型番と数量だけで結構です。</p>
+  <div class="quote-ctas"><a class="quote-cta" href="mailto:nks.taichi@gmail.com?subject=%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%28%E5%B7%A5%E5%85%B7%E3%81%88%E3%82%89%E3%81%B3%E5%A0%82%20/%20kensouki-hannou-shinai%29&amp;body=%E5%B7%A5%E5%85%B7%E3%81%88%E3%82%89%E3%81%B3%E5%A0%82%E3%81%AE%E8%A8%98%E4%BA%8B%E3%82%92%E8%A6%8B%E3%81%A6%E3%80%81%E8%A6%8B%E7%A9%8D%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E2%96%A0%20%E5%93%81%E5%90%8D%E3%83%BB%E5%9E%8B%E7%95%AA%28%E5%88%86%E3%81%8B%E3%82%8B%E7%AF%84%E5%9B%B2%E3%81%A7%29%0A%0A%E2%96%A0%20%E6%95%B0%E9%87%8F%0A%0A%E2%96%A0%20%E5%B8%8C%E6%9C%9B%E7%B4%8D%E6%9C%9F%0A%0A%E2%96%A0%20%E3%81%8A%E5%B1%8A%E3%81%91%E5%85%88%28%E9%83%BD%E9%81%93%E5%BA%9C%E7%9C%8C%E3%81%A0%E3%81%91%E3%81%A7%E3%82%82%E5%8F%AF%29%0A%0A%E2%96%A0%20%E5%BE%A1%E7%A4%BE%E5%90%8D%E3%83%BB%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E5%90%8D%E3%83%BB%E3%81%94%E9%80%A3%E7%B5%A1%E5%85%88%0A%0A%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%E2%94%80%0A%E5%8F%82%E7%85%A7%E3%81%97%E3%81%9F%E8%A8%98%E4%BA%8B%3A%20%E6%A4%9C%E7%9B%B8%E5%99%A8%E3%81%8C%E5%8F%8D%E5%BF%9C%E3%81%97%E3%81%AA%E3%81%84%E3%83%BB%E9%80%86%E7%9B%B8%E3%81%A8%E5%87%BA%E3%82%8B%E5%8E%9F%E5%9B%A0%EF%BD%9C%E9%9B%BB%E7%B7%9A%E5%BE%84%E3%81%A8%E9%9B%BB%E5%9C%A7%E3%81%AE%E5%B7%AE%0Ahttps%3A//kougu-erabido.vercel.app/kensouki-hannou-shinai%0A">メールで見積を依頼する</a></div>
+  <p class="quote-note">見積は無料です。金額・納期は、お問い合わせの内容を確認したうえでお返事にてご案内します。
+  この場で在庫・価格・納期をお約束するものではありません。</p>
+</aside><aside class="shop-block">
+  <span class="pr-tag">PR</span>
+  <p class="shop-lead">この記事で扱った検相器を実際に探す場合はこちらから。
+  価格と在庫は変動するため、最新の情報は販売サイトでご確認ください。</p>
+  <div class="shop-ctas"><a class="shop-cta shop-rakuten" href="https://hb.afl.rakuten.co.jp/ichiba/5644fda0.ae80063f.5644fda1.c556ee7b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%A4%9C%E7%9B%B8%E5%99%A8%20%E4%B8%89%E7%9B%B8%2F&amp;link_type=text" rel="sponsored nofollow" target="_blank">楽天市場で「検相器 三相」を見る</a><a class="shop-cta shop-amazon" href="https://www.amazon.co.jp/s?k=%E6%A4%9C%E7%9B%B8%E5%99%A8%20%E4%B8%89%E7%9B%B8&amp;tag=kouguerabido-22" rel="sponsored nofollow" target="_blank">Amazonで「検相器 三相」を見る</a></div>
+  <p class="shop-note">上記リンクは広告(アフィリエイト)です。リンク経由での購入により当サイトに紹介料が発生する場合がありますが、
+  掲載内容の選定・評価は紹介料の有無とは無関係に、メーカー公式スペックに基づいて行っています。</p>
+</aside></article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>当サイトは、規格・メーカー公式スペック等の一次情報に基づいて工具の選び方を解説するサイトです。実機の使用体験を装ったレビューは掲載していません。</p>
+    <p>当サイトはアフィリエイトプログラムに参加しており、記事内のリンクを経由した購入により報酬を得ることがあります。広告リンクには「PR」表記を行っています。</p>
+    <p>Amazonのアソシエイトとして、工具えらび堂は適格販売により収入を得ています。</p>
+    <nav><a href="/about">運営者情報</a> ／ <a href="/advertise">広告掲載のご案内</a> ／ <a href="/privacy">プライバシーポリシー</a></nav>
+    <nav class="sister-sites">姉妹サイト: <a href="https://seido-web.vercel.app">星導 -Seido-</a> ／ <a href="https://seal-generator.vercel.app">会社印ジェネレーター</a> ／ <a href="https://invoice-tool-kohl.vercel.app">請求書作成ツール</a></nav>
+    <p>&copy; 2026 工具えらび堂</p>
+  </div>
+</footer>
+<script src="/assets/sort.js"></script>
+<!-- アクセス計測(Vercel Web Analytics)。静的サイトなので公式の script タグ方式を使う。
+     Vercel 側で Web Analytics を有効にするまで /_vercel/insights/script.js は 404 を返し、
+     その間このタグは何も送らない。ページの表示には影響しない(defer・失敗しても無視される)。 -->
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
